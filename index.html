@@ -1,36 +1,44 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0;url=https://instagram.com/apskleber"/>
-    <title></title>
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
-    <style>
-        body {
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-          align-items: center;
-          height: 100vh;
-          margin: 0;
-          background-color: #F4F1E9;
-          font-family: 'Raleway', sans-serif;
-          color: #101117;
-        }
-        img {
-          width: 150px;
-          height: auto;
-          margin-bottom: 20px;
-        }
-        p {
-          font-size: 1.2em;
-          font-weight: 500;
-        }
-    </style>
-</head>
-<body>
-    <img src="logo.png" alt="Logo de l'association">
-    <p>Redirection en cours...</p>
-</body>
-</html>
+    <head>
+        <title>APSK</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./style.css">
+        <link rel="icon" type="image/x-icon" href="./assets/ico.ico">
+        <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+    </head>
+        <body>
+        <main>
+            <img src="./assets/closeup_bg.jpeg" alt="Arrière-plan" id="background">
+            <img src="./assets/logo_apsk.png" alt="Logo APSK" id="logo" class="img">
+            <h1 class="title">Bienvenue sur le site de l'Association des Prépas Scientifiques du Lycée Kléber</h1>
+            
+            <section class="events" aria-labelledby="events-title">
+                <h2 class="subtitle" id="events-title">Évènements</h2>
+                <article class="event-card">
+                    <h3 class="event-title">Tournoi sportif : Volley/Badminton</h3>
+                    <span class="event-divider" aria-hidden="true"></span>
+                    <div class="event-actions">
+                        <a href="https://www.helloasso.com/associations/association-des-prepas-scientifiques-du-lycee-kleber-apsk/evenements/tournoi-de-badminton-1" target="_blank" rel="noopener noreferrer" class="event-link event-link--primary">Inscription Badminton  - 15/12</a>
+                        <a href="https://www.helloasso.com/associations/association-des-prepas-scientifiques-du-lycee-kleber-apsk/evenements/tournoi-de-volley-ball" target="_blank" rel="noopener noreferrer" class="event-link event-link--primary">Inscription Volley - 16/12</a>
+                        <a href="./documents/reglement_tournoi_badminton.pdf" target="_blank" rel="noopener noreferrer" class="event-link">Règlement Badminton</a>
+                        <a href="./documents/reglement_tournoi_volley.pdf" target="_blank" rel="noopener noreferrer" class="event-link">Règlement Volley</a>
+                    </div>
+                </article>
+            </section>
+            <a href="./documents/inscription2026.pdf" target="_blank" rel="noopener noreferrer" id="join_button">
+                <h2 class="content" id="join">Rejoindre l'association</h2>
+            </a>
+        <p id="credit_photo">Photos : Patrick Boehler</p>
+        </main>
+        <footer>
+            <h2 class="subtitle">Contact</h2>
+            <a href="https://www.instagram.com/apskleber" target="_blank" class="contact_links">Instagram</a>
+            <a href="https://www.helloasso.com/associations/association-des-prepas-scientifiques-du-lycee-kleber-apsk" target="_blank" class="contact_links">Hello Asso</a>
+            <a href="https://discord.gg/T5Bsxg6R4X" target="_blank" class="contact_links">Discord</a>
+            <a href="mailto:apsk.kleber@gmail.com" class="contact_links">E-mail</a>
+        </footer>
+
+    </body>
+</html> 
